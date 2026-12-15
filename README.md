@@ -125,5 +125,5 @@ The project successfully analyzed electricity consumption data using Oracle SQL 
 This project demonstrates how Oracle SQL, Tableau, and Flask can be integrated to transform raw electricity consumption data into meaningful visual insights. The developed dashboard makes it easier to compare electricity usage across states and regions and understand yearly trends. The Flask integration provides a simple web interface for accessing the dashboard and story, making the project user-friendly and effective for data analysis.
 
 Screenshots/
-    Electricity_Dashboard.png
-    Flask_Web_Application.png
+    Picture1.png
+    Picture2.png
